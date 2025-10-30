@@ -1,28 +1,29 @@
 {
-  "name": "discord-music-bot",
-  "version": "1.0.0",
-  "description": "Advanced Discord Music Bot with Lavalink and Riffy.js",
-  "main": "discord_music_bot.js",
-  "scripts": {
-    "start": "node discord_music_bot.js",
-    "dev": "nodemon discord_music_bot.js"
-  },
+  "name": "discord-anki-bot", 
+  "version": "1.0.0", 
+  "description": "Discord Anki Bot", 
+  "main": "anki_bot.js", 
+  "scripts": { 
+    "start": "node anki_bot.js", 
+    "dev": "nodemon anki_bot.js" 
+  }, 
   "dependencies": {
-  "discord.js": "^14.15.3",
-  "riffy": "1.0.7",
-  "mongoose": "^8.5.3",
-  "lavalink-client": "^2.6.1"
+    "discord.js": "^14.15.3",
+    "mongoose": "^8.5.3",
+    "dotenv": "^10.0.0", 
+    "riffy": "1.0.7", 
+    "lavalink-client": "^2.6.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.4"
   },
   "keywords": [
     "discord",
-    "music",
+    "anki",
     "bot",
-    "lavalink",
-    "riffy"
+    "flashcards",
+    "discord-bot"
   ],
-  "author": "Your Name",
+  "author": "Your Name", 
   "license": "MIT"
 }
